@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="28" passed="28" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-07T19:30:16 IST" name="Automation Exercise Regression Suite" finished-at="2026-06-07T19:32:29 IST" duration-ms="132832">
+    <groups>
+      <group name="negative">
+        <method signature="CartPageTest.verifyGuestUserIsAskedToLoginBeforeCheckout()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" name="verifyGuestUserIsAskedToLoginBeforeCheckout" class="com.automationexercise.testcases.CartPageTest"/>
+        <method signature="LoginTest.verifyBlankLoginDoesNotSubmit()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyBlankLoginDoesNotSubmit" class="com.automationexercise.testcases.LoginTest"/>
+        <method signature="LoginTest.verifyInvalidLoginShowsCorrectError()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyInvalidLoginShowsCorrectError" class="com.automationexercise.testcases.LoginTest"/>
+        <method signature="ProductPageTest.verifyInvalidProductSearchShowsNoProductCards()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyInvalidProductSearchShowsNoProductCards" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="SignupLoginTest.verifyBlankSignupDoesNotOpenAccountInformationPage()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyBlankSignupDoesNotOpenAccountInformationPage" class="com.automationexercise.testcases.SignupLoginTest"/>
+        <method signature="SignupLoginTest.verifyExistingEmailShowsSignupError()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyExistingEmailShowsSignupError" class="com.automationexercise.testcases.SignupLoginTest"/>
+      </group> <!-- negative -->
+      <group name="ui">
+        <method signature="CartPageTest.verifyCartTableLayoutAfterAddingProduct()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" name="verifyCartTableLayoutAfterAddingProduct" class="com.automationexercise.testcases.CartPageTest"/>
+        <method signature="CheckoutTest.verifyCheckoutPageShowsAddressAndOrderSummary()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" name="verifyCheckoutPageShowsAddressAndOrderSummary" class="com.automationexercise.testcases.CheckoutTest"/>
+        <method signature="HomePageTest.verifyHomePageMainSectionsAreVisible()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" name="verifyHomePageMainSectionsAreVisible" class="com.automationexercise.testcases.HomePageTest"/>
+        <method signature="ProductPageTest.verifyProductsPageLayout()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyProductsPageLayout" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="SignupLoginTest.verifyAccountInformationFormIsVisibleAfterSignup()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyAccountInformationFormIsVisibleAfterSignup" class="com.automationexercise.testcases.SignupLoginTest"/>
+        <method signature="SignupLoginTest.verifySignupAndLoginFormsAreVisible()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifySignupAndLoginFormsAreVisible" class="com.automationexercise.testcases.SignupLoginTest"/>
+      </group> <!-- ui -->
+      <group name="regression">
+        <method signature="CartPageTest.verifyMultipleProductsCanBeAddedToCart()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" name="verifyMultipleProductsCanBeAddedToCart" class="com.automationexercise.testcases.CartPageTest"/>
+        <method signature="CartPageTest.verifyProductCanBeRemovedFromCart()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" name="verifyProductCanBeRemovedFromCart" class="com.automationexercise.testcases.CartPageTest"/>
+        <method signature="CartPageTest.verifyProductQuantityFromDetailsPage()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" name="verifyProductQuantityFromDetailsPage" class="com.automationexercise.testcases.CartPageTest"/>
+        <method signature="CheckoutTest.verifyCheckoutPageShowsAddressAndOrderSummary()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" name="verifyCheckoutPageShowsAddressAndOrderSummary" class="com.automationexercise.testcases.CheckoutTest"/>
+        <method signature="CheckoutTest.verifyLoggedInUserCanPlaceOrderAndDownloadInvoice()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" name="verifyLoggedInUserCanPlaceOrderAndDownloadInvoice" class="com.automationexercise.testcases.CheckoutTest"/>
+        <method signature="HomePageTest.verifyCartNavigationFromHomePage()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" name="verifyCartNavigationFromHomePage" class="com.automationexercise.testcases.HomePageTest"/>
+        <method signature="HomePageTest.verifyProductsNavigationFromHomePage()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" name="verifyProductsNavigationFromHomePage" class="com.automationexercise.testcases.HomePageTest"/>
+        <method signature="HomePageTest.verifySignupLoginNavigationFromHomePage()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" name="verifySignupLoginNavigationFromHomePage" class="com.automationexercise.testcases.HomePageTest"/>
+        <method signature="LoginTest.verifyInvalidLoginShowsCorrectError()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyInvalidLoginShowsCorrectError" class="com.automationexercise.testcases.LoginTest"/>
+        <method signature="LoginTest.verifyValidUserCanLogin()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyValidUserCanLogin" class="com.automationexercise.testcases.LoginTest"/>
+        <method signature="LoginTest.verifyValidUserCanLoginAndLogout()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyValidUserCanLoginAndLogout" class="com.automationexercise.testcases.LoginTest"/>
+        <method signature="ProductPageTest.verifyBrandFilterWorks()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyBrandFilterWorks" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="ProductPageTest.verifyCategoryFilterWorks()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyCategoryFilterWorks" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="ProductPageTest.verifyProductDetailsPageShowsProductInformation()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyProductDetailsPageShowsProductInformation" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="ProductPageTest.verifyUserCanSearchProductAndAddToCart()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyUserCanSearchProductAndAddToCart" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="SignupLoginTest.verifyAccountInformationFormIsVisibleAfterSignup()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyAccountInformationFormIsVisibleAfterSignup" class="com.automationexercise.testcases.SignupLoginTest"/>
+        <method signature="SignupLoginTest.verifyExistingEmailShowsSignupError()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyExistingEmailShowsSignupError" class="com.automationexercise.testcases.SignupLoginTest"/>
+        <method signature="SignupLoginTest.verifyNewUserCanCreateAccount()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyNewUserCanCreateAccount" class="com.automationexercise.testcases.SignupLoginTest"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="HomePageTest.verifyHomePageLoadsCorrectly()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" name="verifyHomePageLoadsCorrectly" class="com.automationexercise.testcases.HomePageTest"/>
+      </group> <!-- smoke -->
+      <group name="e2e">
+        <method signature="CheckoutTest.verifyLoggedInUserCanPlaceOrderAndDownloadInvoice()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" name="verifyLoggedInUserCanPlaceOrderAndDownloadInvoice" class="com.automationexercise.testcases.CheckoutTest"/>
+        <method signature="EndToEndShoppingTest.verifyNewUserCanRegisterLoginAddProductAndPlaceOrder()[pri:0, instance:com.automationexercise.testcases.EndToEndShoppingTest@53ce1329]" name="verifyNewUserCanRegisterLoginAddProductAndPlaceOrder" class="com.automationexercise.testcases.EndToEndShoppingTest"/>
+        <method signature="HomePageTest.verifyHomePageLoadsCorrectly()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" name="verifyHomePageLoadsCorrectly" class="com.automationexercise.testcases.HomePageTest"/>
+        <method signature="LoginTest.verifyValidUserCanLoginAndLogout()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyValidUserCanLoginAndLogout" class="com.automationexercise.testcases.LoginTest"/>
+        <method signature="ProductPageTest.verifyUserCanSearchProductAndAddToCart()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" name="verifyUserCanSearchProductAndAddToCart" class="com.automationexercise.testcases.ProductPageTest"/>
+        <method signature="SignupLoginTest.verifyNewUserCanCreateAccount()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" name="verifyNewUserCanCreateAccount" class="com.automationexercise.testcases.SignupLoginTest"/>
+      </group> <!-- e2e -->
+      <group name="positive">
+        <method signature="LoginTest.verifyValidUserCanLogin()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" name="verifyValidUserCanLogin" class="com.automationexercise.testcases.LoginTest"/>
+      </group> <!-- positive -->
+    </groups>
+    <test started-at="2026-06-07T19:30:16 IST" name="Smoke And Regression Tests" finished-at="2026-06-07T19:32:29 IST" duration-ms="132832">
+      <class name="com.automationexercise.testcases.HomePageTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:16 IST" name="openApplication" finished-at="2026-06-07T19:30:22 IST" duration-ms="5486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyCartNavigationFromHomePage()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:22 IST" name="verifyCartNavigationFromHomePage" finished-at="2026-06-07T19:30:23 IST" duration-ms="1117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartNavigationFromHomePage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:23 IST" name="closeBrowser" finished-at="2026-06-07T19:30:23 IST" duration-ms="162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:23 IST" name="openApplication" finished-at="2026-06-07T19:30:25 IST" duration-ms="2098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyHomePageLoadsCorrectly()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:25 IST" name="verifyHomePageLoadsCorrectly" finished-at="2026-06-07T19:30:25 IST" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageLoadsCorrectly -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:25 IST" name="closeBrowser" finished-at="2026-06-07T19:30:25 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:25 IST" name="openApplication" finished-at="2026-06-07T19:30:27 IST" duration-ms="1642" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyHomePageMainSectionsAreVisible()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:27 IST" name="verifyHomePageMainSectionsAreVisible" finished-at="2026-06-07T19:30:27 IST" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageMainSectionsAreVisible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:27 IST" name="closeBrowser" finished-at="2026-06-07T19:30:27 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:27 IST" name="openApplication" finished-at="2026-06-07T19:30:29 IST" duration-ms="2056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyProductsNavigationFromHomePage()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:29 IST" name="verifyProductsNavigationFromHomePage" finished-at="2026-06-07T19:30:30 IST" duration-ms="1172" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsNavigationFromHomePage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:30 IST" name="closeBrowser" finished-at="2026-06-07T19:30:30 IST" duration-ms="147" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:30 IST" name="openApplication" finished-at="2026-06-07T19:30:32 IST" duration-ms="2165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifySignupLoginNavigationFromHomePage()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:32 IST" name="verifySignupLoginNavigationFromHomePage" finished-at="2026-06-07T19:30:33 IST" duration-ms="1013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignupLoginNavigationFromHomePage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.HomePageTest@3b6ddd1d]" started-at="2026-06-07T19:30:33 IST" name="closeBrowser" finished-at="2026-06-07T19:30:34 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.HomePageTest -->
+      <class name="com.automationexercise.testcases.EndToEndShoppingTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.EndToEndShoppingTest@53ce1329]" started-at="2026-06-07T19:32:10 IST" name="openApplication" finished-at="2026-06-07T19:32:12 IST" duration-ms="1494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyNewUserCanRegisterLoginAddProductAndPlaceOrder()[pri:0, instance:com.automationexercise.testcases.EndToEndShoppingTest@53ce1329]" started-at="2026-06-07T19:32:12 IST" name="verifyNewUserCanRegisterLoginAddProductAndPlaceOrder" finished-at="2026-06-07T19:32:29 IST" duration-ms="17215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewUserCanRegisterLoginAddProductAndPlaceOrder -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.EndToEndShoppingTest@53ce1329]" started-at="2026-06-07T19:32:29 IST" name="closeBrowser" finished-at="2026-06-07T19:32:29 IST" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.EndToEndShoppingTest -->
+      <class name="com.automationexercise.testcases.SignupLoginTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:34 IST" name="openApplication" finished-at="2026-06-07T19:30:35 IST" duration-ms="1586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyAccountInformationFormIsVisibleAfterSignup()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:35 IST" name="verifyAccountInformationFormIsVisibleAfterSignup" finished-at="2026-06-07T19:30:36 IST" duration-ms="1105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccountInformationFormIsVisibleAfterSignup -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:36 IST" name="closeBrowser" finished-at="2026-06-07T19:30:36 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:36 IST" name="openApplication" finished-at="2026-06-07T19:30:38 IST" duration-ms="1430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyBlankSignupDoesNotOpenAccountInformationPage()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:38 IST" name="verifyBlankSignupDoesNotOpenAccountInformationPage" finished-at="2026-06-07T19:30:39 IST" duration-ms="912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBlankSignupDoesNotOpenAccountInformationPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:39 IST" name="closeBrowser" finished-at="2026-06-07T19:30:39 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:39 IST" name="openApplication" finished-at="2026-06-07T19:30:40 IST" duration-ms="1204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyExistingEmailShowsSignupError()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:40 IST" name="verifyExistingEmailShowsSignupError" finished-at="2026-06-07T19:30:41 IST" duration-ms="876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExistingEmailShowsSignupError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:41 IST" name="closeBrowser" finished-at="2026-06-07T19:30:41 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:41 IST" name="openApplication" finished-at="2026-06-07T19:30:43 IST" duration-ms="1728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyNewUserCanCreateAccount()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:43 IST" name="verifyNewUserCanCreateAccount" finished-at="2026-06-07T19:30:46 IST" duration-ms="3093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNewUserCanCreateAccount -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:46 IST" name="closeBrowser" finished-at="2026-06-07T19:30:46 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:46 IST" name="openApplication" finished-at="2026-06-07T19:30:48 IST" duration-ms="2131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifySignupAndLoginFormsAreVisible()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:48 IST" name="verifySignupAndLoginFormsAreVisible" finished-at="2026-06-07T19:30:50 IST" duration-ms="1715" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignupAndLoginFormsAreVisible -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.SignupLoginTest@194bcebf]" started-at="2026-06-07T19:30:50 IST" name="closeBrowser" finished-at="2026-06-07T19:30:50 IST" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.SignupLoginTest -->
+      <class name="com.automationexercise.testcases.CartPageTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:29 IST" name="openApplication" finished-at="2026-06-07T19:31:33 IST" duration-ms="3142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyCartTableLayoutAfterAddingProduct()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:33 IST" name="verifyCartTableLayoutAfterAddingProduct" finished-at="2026-06-07T19:31:34 IST" duration-ms="1271" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartTableLayoutAfterAddingProduct -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:34 IST" name="closeBrowser" finished-at="2026-06-07T19:31:34 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:34 IST" name="openApplication" finished-at="2026-06-07T19:31:37 IST" duration-ms="2976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyGuestUserIsAskedToLoginBeforeCheckout()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:37 IST" name="verifyGuestUserIsAskedToLoginBeforeCheckout" finished-at="2026-06-07T19:31:39 IST" duration-ms="2181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGuestUserIsAskedToLoginBeforeCheckout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:39 IST" name="closeBrowser" finished-at="2026-06-07T19:31:39 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:39 IST" name="openApplication" finished-at="2026-06-07T19:31:42 IST" duration-ms="2722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyMultipleProductsCanBeAddedToCart()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:42 IST" name="verifyMultipleProductsCanBeAddedToCart" finished-at="2026-06-07T19:31:44 IST" duration-ms="2231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMultipleProductsCanBeAddedToCart -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:44 IST" name="closeBrowser" finished-at="2026-06-07T19:31:44 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:44 IST" name="openApplication" finished-at="2026-06-07T19:31:47 IST" duration-ms="2185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyProductCanBeRemovedFromCart()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:47 IST" name="verifyProductCanBeRemovedFromCart" finished-at="2026-06-07T19:31:49 IST" duration-ms="2059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductCanBeRemovedFromCart -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:49 IST" name="closeBrowser" finished-at="2026-06-07T19:31:49 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:49 IST" name="openApplication" finished-at="2026-06-07T19:31:51 IST" duration-ms="2273" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyProductQuantityFromDetailsPage()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:51 IST" name="verifyProductQuantityFromDetailsPage" finished-at="2026-06-07T19:31:54 IST" duration-ms="2818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductQuantityFromDetailsPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CartPageTest@4803b726]" started-at="2026-06-07T19:31:54 IST" name="closeBrowser" finished-at="2026-06-07T19:31:54 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.CartPageTest -->
+      <class name="com.automationexercise.testcases.CheckoutTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" started-at="2026-06-07T19:31:54 IST" name="openApplication" finished-at="2026-06-07T19:31:56 IST" duration-ms="2126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyCheckoutPageShowsAddressAndOrderSummary()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" started-at="2026-06-07T19:31:56 IST" name="verifyCheckoutPageShowsAddressAndOrderSummary" finished-at="2026-06-07T19:32:02 IST" duration-ms="5605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutPageShowsAddressAndOrderSummary -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" started-at="2026-06-07T19:32:02 IST" name="closeBrowser" finished-at="2026-06-07T19:32:02 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" started-at="2026-06-07T19:32:02 IST" name="openApplication" finished-at="2026-06-07T19:32:03 IST" duration-ms="1583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyLoggedInUserCanPlaceOrderAndDownloadInvoice()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" started-at="2026-06-07T19:32:03 IST" name="verifyLoggedInUserCanPlaceOrderAndDownloadInvoice" finished-at="2026-06-07T19:32:10 IST" duration-ms="6488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoggedInUserCanPlaceOrderAndDownloadInvoice -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.CheckoutTest@ffaa6af]" started-at="2026-06-07T19:32:10 IST" name="closeBrowser" finished-at="2026-06-07T19:32:10 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.CheckoutTest -->
+      <class name="com.automationexercise.testcases.ProductPageTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:05 IST" name="openApplication" finished-at="2026-06-07T19:31:07 IST" duration-ms="1537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyBrandFilterWorks()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:07 IST" name="verifyBrandFilterWorks" finished-at="2026-06-07T19:31:08 IST" duration-ms="762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBrandFilterWorks -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:08 IST" name="closeBrowser" finished-at="2026-06-07T19:31:08 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:08 IST" name="openApplication" finished-at="2026-06-07T19:31:09 IST" duration-ms="1604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyCategoryFilterWorks()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:09 IST" name="verifyCategoryFilterWorks" finished-at="2026-06-07T19:31:11 IST" duration-ms="1649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryFilterWorks -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:11 IST" name="closeBrowser" finished-at="2026-06-07T19:31:11 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:11 IST" name="openApplication" finished-at="2026-06-07T19:31:13 IST" duration-ms="1582" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyInvalidProductSearchShowsNoProductCards()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:13 IST" name="verifyInvalidProductSearchShowsNoProductCards" finished-at="2026-06-07T19:31:18 IST" duration-ms="4900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidProductSearchShowsNoProductCards -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:18 IST" name="closeBrowser" finished-at="2026-06-07T19:31:18 IST" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:18 IST" name="openApplication" finished-at="2026-06-07T19:31:20 IST" duration-ms="2395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyProductDetailsPageShowsProductInformation()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:20 IST" name="verifyProductDetailsPageShowsProductInformation" finished-at="2026-06-07T19:31:22 IST" duration-ms="1515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductDetailsPageShowsProductInformation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:22 IST" name="closeBrowser" finished-at="2026-06-07T19:31:22 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:22 IST" name="openApplication" finished-at="2026-06-07T19:31:25 IST" duration-ms="3117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyProductsPageLayout()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:25 IST" name="verifyProductsPageLayout" finished-at="2026-06-07T19:31:25 IST" duration-ms="506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsPageLayout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:25 IST" name="closeBrowser" finished-at="2026-06-07T19:31:26 IST" duration-ms="131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:26 IST" name="openApplication" finished-at="2026-06-07T19:31:27 IST" duration-ms="1619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyUserCanSearchProductAndAddToCart()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:27 IST" name="verifyUserCanSearchProductAndAddToCart" finished-at="2026-06-07T19:31:29 IST" duration-ms="2044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserCanSearchProductAndAddToCart -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.ProductPageTest@f0da945]" started-at="2026-06-07T19:31:29 IST" name="closeBrowser" finished-at="2026-06-07T19:31:29 IST" duration-ms="139" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.ProductPageTest -->
+      <class name="com.automationexercise.testcases.LoginTest">
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:50 IST" name="openApplication" finished-at="2026-06-07T19:30:52 IST" duration-ms="2272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyBlankLoginDoesNotSubmit()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:52 IST" name="verifyBlankLoginDoesNotSubmit" finished-at="2026-06-07T19:30:54 IST" duration-ms="1315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBlankLoginDoesNotSubmit -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:54 IST" name="closeBrowser" finished-at="2026-06-07T19:30:54 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:54 IST" name="openApplication" finished-at="2026-06-07T19:30:56 IST" duration-ms="2186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyInvalidLoginShowsCorrectError()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:56 IST" name="verifyInvalidLoginShowsCorrectError" finished-at="2026-06-07T19:30:58 IST" duration-ms="1469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidLoginShowsCorrectError -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:58 IST" name="closeBrowser" finished-at="2026-06-07T19:30:58 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:58 IST" name="openApplication" finished-at="2026-06-07T19:30:59 IST" duration-ms="1073" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyValidUserCanLogin()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:30:59 IST" name="verifyValidUserCanLogin" finished-at="2026-06-07T19:31:01 IST" duration-ms="2297" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidUserCanLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:31:01 IST" name="closeBrowser" finished-at="2026-06-07T19:31:01 IST" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="openApplication()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:31:01 IST" name="openApplication" finished-at="2026-06-07T19:31:03 IST" duration-ms="1541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApplication -->
+        <test-method signature="verifyValidUserCanLoginAndLogout()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:31:03 IST" name="verifyValidUserCanLoginAndLogout" finished-at="2026-06-07T19:31:05 IST" duration-ms="2495" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidUserCanLoginAndLogout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.automationexercise.testcases.LoginTest@17497425]" started-at="2026-06-07T19:31:05 IST" name="closeBrowser" finished-at="2026-06-07T19:31:05 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.automationexercise.testcases.LoginTest -->
+    </test> <!-- Smoke And Regression Tests -->
+  </suite> <!-- Automation Exercise Regression Suite -->
+</testng-results>

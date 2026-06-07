@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Automation Exercise Regression Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span>testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span>6 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Automation_Exercise_Regression_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">28 methods,   28 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" class="hide-methods passed suite-Automation_Exercise_Regression_Suite"> (hide)</a> <!-- hide-methods passed suite-Automation_Exercise_Regression_Suite -->
+                      <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" class="show-methods passed suite-Automation_Exercise_Regression_Suite"> (show)</a> <!-- show-methods passed suite-Automation_Exercise_Regression_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Automation_Exercise_Regression_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.SignupLoginTest" class="method navigator-link" hash-for-method="verifyAccountInformationFormIsVisibleAfterSignup">verifyAccountInformationFormIsVisibleAfterSignup</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.LoginTest" class="method navigator-link" hash-for-method="verifyBlankLoginDoesNotSubmit">verifyBlankLoginDoesNotSubmit</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.SignupLoginTest" class="method navigator-link" hash-for-method="verifyBlankSignupDoesNotOpenAccountInformationPage">verifyBlankSignupDoesNotOpenAccountInformationPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.ProductPageTest" class="method navigator-link" hash-for-method="verifyBrandFilterWorks">verifyBrandFilterWorks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.HomePageTest" class="method navigator-link" hash-for-method="verifyCartNavigationFromHomePage">verifyCartNavigationFromHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CartPageTest" class="method navigator-link" hash-for-method="verifyCartTableLayoutAfterAddingProduct">verifyCartTableLayoutAfterAddingProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.ProductPageTest" class="method navigator-link" hash-for-method="verifyCategoryFilterWorks">verifyCategoryFilterWorks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CheckoutTest" class="method navigator-link" hash-for-method="verifyCheckoutPageShowsAddressAndOrderSummary">verifyCheckoutPageShowsAddressAndOrderSummary</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.SignupLoginTest" class="method navigator-link" hash-for-method="verifyExistingEmailShowsSignupError">verifyExistingEmailShowsSignupError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CartPageTest" class="method navigator-link" hash-for-method="verifyGuestUserIsAskedToLoginBeforeCheckout">verifyGuestUserIsAskedToLoginBeforeCheckout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.HomePageTest" class="method navigator-link" hash-for-method="verifyHomePageLoadsCorrectly">verifyHomePageLoadsCorrectly</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.HomePageTest" class="method navigator-link" hash-for-method="verifyHomePageMainSectionsAreVisible">verifyHomePageMainSectionsAreVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.LoginTest" class="method navigator-link" hash-for-method="verifyInvalidLoginShowsCorrectError">verifyInvalidLoginShowsCorrectError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.ProductPageTest" class="method navigator-link" hash-for-method="verifyInvalidProductSearchShowsNoProductCards">verifyInvalidProductSearchShowsNoProductCards</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CheckoutTest" class="method navigator-link" hash-for-method="verifyLoggedInUserCanPlaceOrderAndDownloadInvoice">verifyLoggedInUserCanPlaceOrderAndDownloadInvoice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CartPageTest" class="method navigator-link" hash-for-method="verifyMultipleProductsCanBeAddedToCart">verifyMultipleProductsCanBeAddedToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.SignupLoginTest" class="method navigator-link" hash-for-method="verifyNewUserCanCreateAccount">verifyNewUserCanCreateAccount</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.EndToEndShoppingTest" class="method navigator-link" hash-for-method="verifyNewUserCanRegisterLoginAddProductAndPlaceOrder">verifyNewUserCanRegisterLoginAddProductAndPlaceOrder</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CartPageTest" class="method navigator-link" hash-for-method="verifyProductCanBeRemovedFromCart">verifyProductCanBeRemovedFromCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.ProductPageTest" class="method navigator-link" hash-for-method="verifyProductDetailsPageShowsProductInformation">verifyProductDetailsPageShowsProductInformation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.CartPageTest" class="method navigator-link" hash-for-method="verifyProductQuantityFromDetailsPage">verifyProductQuantityFromDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.HomePageTest" class="method navigator-link" hash-for-method="verifyProductsNavigationFromHomePage">verifyProductsNavigationFromHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.ProductPageTest" class="method navigator-link" hash-for-method="verifyProductsPageLayout">verifyProductsPageLayout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.SignupLoginTest" class="method navigator-link" hash-for-method="verifySignupAndLoginFormsAreVisible">verifySignupAndLoginFormsAreVisible</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.HomePageTest" class="method navigator-link" hash-for-method="verifySignupLoginNavigationFromHomePage">verifySignupLoginNavigationFromHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.ProductPageTest" class="method navigator-link" hash-for-method="verifyUserCanSearchProductAndAddToCart">verifyUserCanSearchProductAndAddToCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.LoginTest" class="method navigator-link" hash-for-method="verifyValidUserCanLogin">verifyValidUserCanLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Automation_Exercise_Regression_Suite" title="com.automationexercise.testcases.LoginTest" class="method navigator-link" hash-for-method="verifyValidUserCanLoginAndLogout">verifyValidUserCanLoginAndLogout</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Automation_Exercise_Regression_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Automation_Exercise_Regression_Suite" class="panel Automation_Exercise_Regression_Suite">
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.CartPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartTableLayoutAfterAddingProduct">
+                  </a> <!-- verifyCartTableLayoutAfterAddingProduct -->
+                  <span class="method-name">verifyCartTableLayoutAfterAddingProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyGuestUserIsAskedToLoginBeforeCheckout">
+                  </a> <!-- verifyGuestUserIsAskedToLoginBeforeCheckout -->
+                  <span class="method-name">verifyGuestUserIsAskedToLoginBeforeCheckout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyMultipleProductsCanBeAddedToCart">
+                  </a> <!-- verifyMultipleProductsCanBeAddedToCart -->
+                  <span class="method-name">verifyMultipleProductsCanBeAddedToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductCanBeRemovedFromCart">
+                  </a> <!-- verifyProductCanBeRemovedFromCart -->
+                  <span class="method-name">verifyProductCanBeRemovedFromCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductQuantityFromDetailsPage">
+                  </a> <!-- verifyProductQuantityFromDetailsPage -->
+                  <span class="method-name">verifyProductQuantityFromDetailsPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.ProductPageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBrandFilterWorks">
+                  </a> <!-- verifyBrandFilterWorks -->
+                  <span class="method-name">verifyBrandFilterWorks</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCategoryFilterWorks">
+                  </a> <!-- verifyCategoryFilterWorks -->
+                  <span class="method-name">verifyCategoryFilterWorks</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidProductSearchShowsNoProductCards">
+                  </a> <!-- verifyInvalidProductSearchShowsNoProductCards -->
+                  <span class="method-name">verifyInvalidProductSearchShowsNoProductCards</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductDetailsPageShowsProductInformation">
+                  </a> <!-- verifyProductDetailsPageShowsProductInformation -->
+                  <span class="method-name">verifyProductDetailsPageShowsProductInformation</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductsPageLayout">
+                  </a> <!-- verifyProductsPageLayout -->
+                  <span class="method-name">verifyProductsPageLayout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUserCanSearchProductAndAddToCart">
+                  </a> <!-- verifyUserCanSearchProductAndAddToCart -->
+                  <span class="method-name">verifyUserCanSearchProductAndAddToCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.EndToEndShoppingTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNewUserCanRegisterLoginAddProductAndPlaceOrder">
+                  </a> <!-- verifyNewUserCanRegisterLoginAddProductAndPlaceOrder -->
+                  <span class="method-name">verifyNewUserCanRegisterLoginAddProductAndPlaceOrder</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCartNavigationFromHomePage">
+                  </a> <!-- verifyCartNavigationFromHomePage -->
+                  <span class="method-name">verifyCartNavigationFromHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePageLoadsCorrectly">
+                  </a> <!-- verifyHomePageLoadsCorrectly -->
+                  <span class="method-name">verifyHomePageLoadsCorrectly</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePageMainSectionsAreVisible">
+                  </a> <!-- verifyHomePageMainSectionsAreVisible -->
+                  <span class="method-name">verifyHomePageMainSectionsAreVisible</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyProductsNavigationFromHomePage">
+                  </a> <!-- verifyProductsNavigationFromHomePage -->
+                  <span class="method-name">verifyProductsNavigationFromHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySignupLoginNavigationFromHomePage">
+                  </a> <!-- verifySignupLoginNavigationFromHomePage -->
+                  <span class="method-name">verifySignupLoginNavigationFromHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.SignupLoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAccountInformationFormIsVisibleAfterSignup">
+                  </a> <!-- verifyAccountInformationFormIsVisibleAfterSignup -->
+                  <span class="method-name">verifyAccountInformationFormIsVisibleAfterSignup</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBlankSignupDoesNotOpenAccountInformationPage">
+                  </a> <!-- verifyBlankSignupDoesNotOpenAccountInformationPage -->
+                  <span class="method-name">verifyBlankSignupDoesNotOpenAccountInformationPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyExistingEmailShowsSignupError">
+                  </a> <!-- verifyExistingEmailShowsSignupError -->
+                  <span class="method-name">verifyExistingEmailShowsSignupError</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNewUserCanCreateAccount">
+                  </a> <!-- verifyNewUserCanCreateAccount -->
+                  <span class="method-name">verifyNewUserCanCreateAccount</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySignupAndLoginFormsAreVisible">
+                  </a> <!-- verifySignupAndLoginFormsAreVisible -->
+                  <span class="method-name">verifySignupAndLoginFormsAreVisible</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.CheckoutTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCheckoutPageShowsAddressAndOrderSummary">
+                  </a> <!-- verifyCheckoutPageShowsAddressAndOrderSummary -->
+                  <span class="method-name">verifyCheckoutPageShowsAddressAndOrderSummary</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoggedInUserCanPlaceOrderAndDownloadInvoice">
+                  </a> <!-- verifyLoggedInUserCanPlaceOrderAndDownloadInvoice -->
+                  <span class="method-name">verifyLoggedInUserCanPlaceOrderAndDownloadInvoice</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+          <div class="suite-Automation_Exercise_Regression_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.automationexercise.testcases.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBlankLoginDoesNotSubmit">
+                  </a> <!-- verifyBlankLoginDoesNotSubmit -->
+                  <span class="method-name">verifyBlankLoginDoesNotSubmit</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidLoginShowsCorrectError">
+                  </a> <!-- verifyInvalidLoginShowsCorrectError -->
+                  <span class="method-name">verifyInvalidLoginShowsCorrectError</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyValidUserCanLogin">
+                  </a> <!-- verifyValidUserCanLogin -->
+                  <span class="method-name">verifyValidUserCanLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyValidUserCanLoginAndLogout">
+                  </a> <!-- verifyValidUserCanLoginAndLogout -->
+                  <span class="method-name">verifyValidUserCanLoginAndLogout</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Automation_Exercise_Regression_Suite-class-passed -->
+        </div> <!-- panel Automation_Exercise_Regression_Suite -->
+        <div panel-name="test-xml-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/Users/ayx106599/Downloads/automation-exercise-framework/src/test/resources/testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Automation Exercise Regression Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Smoke And Regression Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.HomePageTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.SignupLoginTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.LoginTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.ProductPageTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.CartPageTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.CheckoutTest&quot;/&gt;
+      &lt;class name=&quot;com.automationexercise.testcases.EndToEndShoppingTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Smoke And Regression Tests --&gt;
+&lt;/suite&gt; &lt;!-- Automation Exercise Regression Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Automation Exercise Regression Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Smoke And Regression Tests (7 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Automation Exercise Regression Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">e2e</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyHomePageLoadsCorrectly</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyLoggedInUserCanPlaceOrderAndDownloadInvoice</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyNewUserCanCreateAccount</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyNewUserCanRegisterLoginAddProductAndPlaceOrder</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyUserCanSearchProductAndAddToCart</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyValidUserCanLoginAndLogout</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">negative</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyBlankLoginDoesNotSubmit</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyBlankSignupDoesNotOpenAccountInformationPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyExistingEmailShowsSignupError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyGuestUserIsAskedToLoginBeforeCheckout</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyInvalidLoginShowsCorrectError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyInvalidProductSearchShowsNoProductCards</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">positive</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyValidUserCanLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyAccountInformationFormIsVisibleAfterSignup</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyBrandFilterWorks</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyCartNavigationFromHomePage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyCategoryFilterWorks</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyCheckoutPageShowsAddressAndOrderSummary</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyExistingEmailShowsSignupError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyInvalidLoginShowsCorrectError</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyLoggedInUserCanPlaceOrderAndDownloadInvoice</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyMultipleProductsCanBeAddedToCart</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyNewUserCanCreateAccount</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyProductCanBeRemovedFromCart</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyProductDetailsPageShowsProductInformation</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyProductQuantityFromDetailsPage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyProductsNavigationFromHomePage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifySignupLoginNavigationFromHomePage</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyUserCanSearchProductAndAddToCart</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyValidUserCanLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyValidUserCanLoginAndLogout</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyHomePageLoadsCorrectly</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">ui</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyAccountInformationFormIsVisibleAfterSignup</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyCartTableLayoutAfterAddingProduct</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyCheckoutPageShowsAddressAndOrderSummary</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyHomePageMainSectionsAreVisible</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifyProductsPageLayout</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">verifySignupAndLoginFormsAreVisible</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Automation Exercise Regression Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Automation_Exercise_Regression_Suite');
+function tableData_Automation_Exercise_Regression_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(28);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyNewUserCanRegisterLoginAddProductAndPlaceOrder')
+data.setCell(0, 2, 'com.automationexercise.testcases.EndToEndShoppingTest')
+data.setCell(0, 3, 17215);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyLoggedInUserCanPlaceOrderAndDownloadInvoice')
+data.setCell(1, 2, 'com.automationexercise.testcases.CheckoutTest')
+data.setCell(1, 3, 6488);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyCheckoutPageShowsAddressAndOrderSummary')
+data.setCell(2, 2, 'com.automationexercise.testcases.CheckoutTest')
+data.setCell(2, 3, 5605);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyInvalidProductSearchShowsNoProductCards')
+data.setCell(3, 2, 'com.automationexercise.testcases.ProductPageTest')
+data.setCell(3, 3, 4900);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyNewUserCanCreateAccount')
+data.setCell(4, 2, 'com.automationexercise.testcases.SignupLoginTest')
+data.setCell(4, 3, 3093);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyProductQuantityFromDetailsPage')
+data.setCell(5, 2, 'com.automationexercise.testcases.CartPageTest')
+data.setCell(5, 3, 2818);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyValidUserCanLoginAndLogout')
+data.setCell(6, 2, 'com.automationexercise.testcases.LoginTest')
+data.setCell(6, 3, 2495);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyValidUserCanLogin')
+data.setCell(7, 2, 'com.automationexercise.testcases.LoginTest')
+data.setCell(7, 3, 2297);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyMultipleProductsCanBeAddedToCart')
+data.setCell(8, 2, 'com.automationexercise.testcases.CartPageTest')
+data.setCell(8, 3, 2231);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyGuestUserIsAskedToLoginBeforeCheckout')
+data.setCell(9, 2, 'com.automationexercise.testcases.CartPageTest')
+data.setCell(9, 3, 2181);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyProductCanBeRemovedFromCart')
+data.setCell(10, 2, 'com.automationexercise.testcases.CartPageTest')
+data.setCell(10, 3, 2059);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyUserCanSearchProductAndAddToCart')
+data.setCell(11, 2, 'com.automationexercise.testcases.ProductPageTest')
+data.setCell(11, 3, 2044);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifySignupAndLoginFormsAreVisible')
+data.setCell(12, 2, 'com.automationexercise.testcases.SignupLoginTest')
+data.setCell(12, 3, 1715);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyCategoryFilterWorks')
+data.setCell(13, 2, 'com.automationexercise.testcases.ProductPageTest')
+data.setCell(13, 3, 1649);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyProductDetailsPageShowsProductInformation')
+data.setCell(14, 2, 'com.automationexercise.testcases.ProductPageTest')
+data.setCell(14, 3, 1515);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyInvalidLoginShowsCorrectError')
+data.setCell(15, 2, 'com.automationexercise.testcases.LoginTest')
+data.setCell(15, 3, 1469);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyBlankLoginDoesNotSubmit')
+data.setCell(16, 2, 'com.automationexercise.testcases.LoginTest')
+data.setCell(16, 3, 1315);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyCartTableLayoutAfterAddingProduct')
+data.setCell(17, 2, 'com.automationexercise.testcases.CartPageTest')
+data.setCell(17, 3, 1271);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyProductsNavigationFromHomePage')
+data.setCell(18, 2, 'com.automationexercise.testcases.HomePageTest')
+data.setCell(18, 3, 1172);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyCartNavigationFromHomePage')
+data.setCell(19, 2, 'com.automationexercise.testcases.HomePageTest')
+data.setCell(19, 3, 1117);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyAccountInformationFormIsVisibleAfterSignup')
+data.setCell(20, 2, 'com.automationexercise.testcases.SignupLoginTest')
+data.setCell(20, 3, 1105);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'verifySignupLoginNavigationFromHomePage')
+data.setCell(21, 2, 'com.automationexercise.testcases.HomePageTest')
+data.setCell(21, 3, 1013);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'verifyBlankSignupDoesNotOpenAccountInformationPage')
+data.setCell(22, 2, 'com.automationexercise.testcases.SignupLoginTest')
+data.setCell(22, 3, 912);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'verifyExistingEmailShowsSignupError')
+data.setCell(23, 2, 'com.automationexercise.testcases.SignupLoginTest')
+data.setCell(23, 3, 876);
+data.setCell(24, 0, 24)
+data.setCell(24, 1, 'verifyBrandFilterWorks')
+data.setCell(24, 2, 'com.automationexercise.testcases.ProductPageTest')
+data.setCell(24, 3, 762);
+data.setCell(25, 0, 25)
+data.setCell(25, 1, 'verifyProductsPageLayout')
+data.setCell(25, 2, 'com.automationexercise.testcases.ProductPageTest')
+data.setCell(25, 3, 506);
+data.setCell(26, 0, 26)
+data.setCell(26, 1, 'verifyHomePageMainSectionsAreVisible')
+data.setCell(26, 2, 'com.automationexercise.testcases.HomePageTest')
+data.setCell(26, 3, 46);
+data.setCell(27, 0, 27)
+data.setCell(27, 1, 'verifyHomePageLoadsCorrectly')
+data.setCell(27, 2, 'com.automationexercise.testcases.HomePageTest')
+data.setCell(27, 3, 24);
+window.suiteTableData['Automation_Exercise_Regression_Suite']= { tableData: data, tableDiv: 'times-div-Automation_Exercise_Regression_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Automation_Exercise_Regression_Suite">
+              </div> <!-- times-div-Automation_Exercise_Regression_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Automation Exercise Regression Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Automation_Exercise_Regression_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.HomePageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCartNavigationFromHomePage</span>
+                <span class="method-start">5487 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">6604 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">6767 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePageLoadsCorrectly</span>
+                <span class="method-start">8865 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">8889 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">9033 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePageMainSectionsAreVisible</span>
+                <span class="method-start">10675 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">10721 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">10867 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductsNavigationFromHomePage</span>
+                <span class="method-start">12923 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">14095 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">14242 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySignupLoginNavigationFromHomePage</span>
+                <span class="method-start">16407 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">17421 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.SignupLoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">17557 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAccountInformationFormIsVisibleAfterSignup</span>
+                <span class="method-start">19143 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">20248 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">20401 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyBlankSignupDoesNotOpenAccountInformationPage</span>
+                <span class="method-start">21831 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">22744 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">22887 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyExistingEmailShowsSignupError</span>
+                <span class="method-start">24091 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">24968 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">25112 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyNewUserCanCreateAccount</span>
+                <span class="method-start">26840 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">29933 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">30073 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifySignupAndLoginFormsAreVisible</span>
+                <span class="method-start">32204 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">33919 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">34087 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyBlankLoginDoesNotSubmit</span>
+                <span class="method-start">36359 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">37675 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">37810 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyInvalidLoginShowsCorrectError</span>
+                <span class="method-start">39996 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">41465 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">41601 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyValidUserCanLogin</span>
+                <span class="method-start">42674 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">44971 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">45118 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyValidUserCanLoginAndLogout</span>
+                <span class="method-start">46659 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">49154 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.ProductPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">49291 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyBrandFilterWorks</span>
+                <span class="method-start">50828 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">51591 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">51721 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCategoryFilterWorks</span>
+                <span class="method-start">53325 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">54974 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">55104 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyInvalidProductSearchShowsNoProductCards</span>
+                <span class="method-start">56686 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">61586 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">61730 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductDetailsPageShowsProductInformation</span>
+                <span class="method-start">64125 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">65641 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">65780 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductsPageLayout</span>
+                <span class="method-start">68897 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">69403 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">69535 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyUserCanSearchProductAndAddToCart</span>
+                <span class="method-start">71154 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">73198 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.CartPageTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">73338 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCartTableLayoutAfterAddingProduct</span>
+                <span class="method-start">76481 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">77753 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">77891 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyGuestUserIsAskedToLoginBeforeCheckout</span>
+                <span class="method-start">80868 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">83049 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">83182 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyMultipleProductsCanBeAddedToCart</span>
+                <span class="method-start">85904 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">88135 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">88276 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductCanBeRemovedFromCart</span>
+                <span class="method-start">90461 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">92520 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">92655 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyProductQuantityFromDetailsPage</span>
+                <span class="method-start">94928 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">97746 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.CheckoutTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">97885 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyCheckoutPageShowsAddressAndOrderSummary</span>
+                <span class="method-start">100011 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">105616 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">105751 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLoggedInUserCanPlaceOrderAndDownloadInvoice</span>
+                <span class="method-start">107334 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">113822 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.automationexercise.testcases.EndToEndShoppingTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openApplication</span>
+                <span class="method-start">113960 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyNewUserCanRegisterLoginAddProductAndPlaceOrder</span>
+                <span class="method-start">115454 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">132669 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
